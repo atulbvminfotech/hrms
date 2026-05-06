@@ -88,6 +88,10 @@ Route::prefix('projects')->group(function (){
         return view('projects.projects');
     });
 
+    Route::get('/tasks', function () {
+        return view('projects.tasks');
+    })->name('tasks');
+
 });
 
 
