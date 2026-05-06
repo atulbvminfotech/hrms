@@ -1,0 +1,28 @@
+/* Typography override:
+   The original SmartHR template uses "CircularStd" served from assets/fonts/.
+   If those font files are missing, browsers fall back to system fonts and the UI
+   looks different. This file provides a consistent fallback (Inter), and will
+   automatically prefer CircularStd if you add the original font files later. */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --hrms-font-sans: "CircularStd", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  font-family: var(--hrms-font-sans) !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.page-title,
+.breadcrumb,
+.btn,
+.form-control,
+.select2-container,
+.dropdown-menu,
+.sidebar,
+.header {
+  font-family: var(--hrms-font-sans) !important;
+}
+
