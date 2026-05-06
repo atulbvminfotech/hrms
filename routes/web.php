@@ -68,7 +68,7 @@ Route::prefix('clients')->group(function (){
 
     Route::get('/', function () {
         return view('clients.clients');
-    });
+    })->name('clients');
 
     Route::get('/chat', function () {
         return view('clients.chat');
@@ -86,14 +86,37 @@ Route::prefix('projects')->group(function (){
 
     Route::get('/', function () {
         return view('projects.projects');
-    });
+    })->name('projects');
 
     Route::get('/tasks', function () {
-        return view('projects.tasks');
+        return view('projects.task');
     })->name('tasks');
 
+    Route::get('/task-board', function () {
+        return view('projects.task-board');
+    })->name('task.board');
+
+    Route::get('/task-view', function () {
+        return view('projects.project-view');
+    })->name('task.view');
+
+}); 
+
+// Leads
+Route::prefix('leads')->group(function (){
+
+    Route::get('/', function () {
+        return view('leads.leads');
+    })->name('leads');
 });
 
+// tickets Routes
 
+Route::prefix('tickets')->group(function (){
 
+    Route::get('/', function () {
+        return view('tickets.tickets');
+    })->name('tickets');
+
+});
 

@@ -396,55 +396,59 @@
 							<li class="menu-title"> 
 								<span>Employees</span>
 							</li>
-							<li class="submenu">
+							<li class="submenu {{ request()->routeIs('employees.*', 'holidays.*', 'leaves.*', 'attendance.*', 'departments.*', 'designations.*', 'timesheet.*', 'shift.*', 'overtime.*') ? 'active' : '' }}">
 								<a href="#" class="noti-dot"><i class="la la-user"></i> <span> Employees</span> <span class="menu-arrow"></span></a>
 								<ul>
-<li><a href="{{ route('employees.index') }}">All Employees</a></li>
+									<li><a href="{{ route('employees.index') }}" class="{{ request()->routeIs('employees.index') ? 'active' : '' }}">All Employees</a></li>
 
-<li><a href="{{ route('holidays.index') }}">Holidays</a></li>
+									<li><a href="{{ route('holidays.index') }}" class="{{ request()->routeIs('holidays.index') ? 'active' : '' }}">Holidays</a></li>
 
-<li>
-    <a href="{{ route('leaves.admin') }}">
-        Leaves (Admin)
-        <span class="badge rounded-pill bg-primary float-end">1</span>
-    </a>
-</li>
+									<li>
+										<a href="{{ route('leaves.admin') }}" class="{{ request()->routeIs('leaves.admin') ? 'active' : '' }}">
+											Leaves (Admin)
+											<span class="badge rounded-pill bg-primary float-end">1</span>
+										</a>
+									</li>
 
-<li><a href="{{ route('leaves.employee') }}">Leaves (Employee)</a></li>
+									<li><a href="{{ route('leaves.employee') }}" class="{{ request()->routeIs('leaves.employee') ? 'active' : '' }}">Leaves (Employee)</a></li>
 
-<li><a href="{{ route('leaves.settings') }}">Leave Settings</a></li>
+									<li><a href="{{ route('leaves.settings') }}" class="{{ request()->routeIs('leaves.settings') ? 'active' : '' }}">Leave Settings</a></li>
 
-<li><a href="{{ route('attendance.admin') }}">Attendance (Admin)</a></li>
+									<li><a href="{{ route('attendance.admin') }}" class="{{ request()->routeIs('attendance.admin') ? 'active' : '' }}">Attendance (Admin)</a></li>
 
-<li><a href="{{ route('attendance.employee') }}">Attendance (Employee)</a></li>
+									<li><a href="{{ route('attendance.employee') }}" class="{{ request()->routeIs('attendance.employee') ? 'active' : '' }}">Attendance (Employee)</a></li>
 
-<li><a href="{{ route('departments.index') }}">Departments</a></li>
+									<li><a href="{{ route('departments.index') }}" class="{{ request()->routeIs('departments.index') ? 'active' : '' }}">Departments</a></li>
 
-<li><a href="{{ route('designations.index') }}">Designations</a></li>
+									<li><a href="{{ route('designations.index') }}" class="{{ request()->routeIs('designations.index') ? 'active' : '' }}">Designations</a></li>
 
-<li><a href="{{ route('timesheet.index') }}">Timesheet</a></li>
+									<li><a href="{{ route('timesheet.index') }}" class="{{ request()->routeIs('timesheet.index') ? 'active' : '' }}">Timesheet</a></li>
 
-<li><a href="{{ route('shift.index') }}">Shift & Schedule</a></li>
+									<li><a href="{{ route('shift.index') }}" class="{{ request()->routeIs('shift.index') ? 'active' : '' }}">Shift & Schedule</a></li>
 
-<li><a href="{{ route('overtime.index') }}">Overtime</a></li>
+									<li><a href="{{ route('overtime.index') }}" class="{{ request()->routeIs('overtime.index') ? 'active' : '' }}">Overtime</a></li>
 								</ul>
 							</li>
-							<li> 
-								<a href="clients.html"><i class="la la-users"></i> <span>Clients</span></a>
+
+							<li class="{{ request()->routeIs('clients') ? 'active' : '' }}">
+								<a href="{{ route('clients') }}"><i class="la la-users"></i> <span>Clients</span></a>
 							</li>
-							<li class="submenu">
+
+							<li class="submenu {{ request()->routeIs('projects', 'tasks', 'task.board') ? 'active' : '' }}">
 								<a href="#"><i class="la la-rocket"></i> <span> Projects</span> <span class="menu-arrow"></span></a>
 								<ul>
-									<li><a href="projects.html">Projects</a></li>
-									<li><a href="tasks.html">Tasks</a></li>
-									<li><a href="task-board.html">Task Board</a></li>
-								</ul>
+									<li><a href="{{ route('projects') }}" class="{{ request()->routeIs('projects') ? 'active' : '' }}">Projects</a></li>
+									<li><a href="{{ route('tasks') }}" class="{{ request()->routeIs('tasks') ? 'active' : '' }}">Tasks</a></li>
+									<li><a href="{{ route('task.board') }}" class="{{ request()->routeIs('task.board') ? 'active' : '' }}">Task Board</a></li>
+								</ul> 
 							</li>
-							<li> 
-								<a href="leads.html"><i class="la la-user-secret"></i> <span>Leads</span></a>
+
+							<li class="{{ request()->routeIs('leads') ? 'active' : '' }}">
+								<a href="{{ route('leads') }}"><i class="la la-user-secret"></i> <span>Leads</span></a>
 							</li>
-							<li> 
-								<a href="tickets.html"><i class="la la-ticket"></i> <span>Tickets</span></a>
+
+							<li class="{{ request()->routeIs('tickets') ? 'active' : '' }}">
+								<a href="{{ route('tickets') }}"><i class="la la-ticket"></i> <span>Tickets</span></a>
 							</li>
 							{{-- <li class="menu-title"> 
 								<span>HR</span>
